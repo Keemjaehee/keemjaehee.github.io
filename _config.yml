@@ -15,8 +15,8 @@ title_separator          : "-"
 name                     : &name "Jaehui Kim"
 description              : &description "김재희의 학술 홈페이지 | Jaehui Kim's academic portfolio"
 url                      : "https://keemjaehee.github.io"
-baseurl                  : "/kimjaehui.github.io"
-repository               : "Keemjaehee/kimjaehui.github.io"
+baseurl                  : ""
+repository               : "Keemjaehee/keemjaehee.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
