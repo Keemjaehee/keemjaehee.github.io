@@ -14,7 +14,7 @@ author_profile: true
 **Jaehui Kim**, Taijun Kang, and Hee-Woong Kim. *WITS 2026*, <mark><em>Accepted</em></mark>.
 
 **Harmful but Unseen? A Theory-Driven Artifact for Harmful Video Detection**<br>
-Seongbeom Kim, **Jaehui Kim**, and Hee-Woong Kim.
+Seongbeom Kim, **Jaehui Kim**, and Hee-Woong Kim. Target Journal: *Information Systems Research (ISR)*.
 
 **Ontology-Grounded Adversarial Prompt Detection: Modeling Protected-State Manipulation**<br>
 Jinho Kang, **Jaehui Kim**, and Hee-Woong Kim.

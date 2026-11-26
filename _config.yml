@@ -10,7 +10,7 @@
 # Basic Site Settings
 locale                   : "ko-KR"
 site_theme               : "default"
-title                    : "Jaehui Kim (김재희)"
+title                    : "Jaehui Kim's Archive"
 title_separator          : "-"
 name                     : &name "Jaehui Kim"
 description              : &description "김재희의 학술 홈페이지 | Jaehui Kim's academic portfolio"
@@ -25,7 +25,7 @@ author:
   avatar           : "KakaoTalk_Photo_2026-07-31-19-13-59.jpeg"
   name             : "Jaehui Kim (김재희)"
   pronouns         :
-  bio              : "Yonsei Univ, Graduate School of Information · Business Intelligence, Decision Support System, Demand Forecasting"
+  bio              : "Ph.D. Student, Graduate School of Information, Yonsei University · Business Intelligence, Decision Support System, Demand Forecasting"
   location         : "Seoul, Korea"
   employer         : "Yonsei University"
   uri              :
