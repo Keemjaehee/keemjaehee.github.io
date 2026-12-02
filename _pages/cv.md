@@ -9,6 +9,13 @@ redirect_from:
 
 {% include base_path %}
 
+<style>
+  .archive > h1:not(.page__title) { margin-top: 2em; margin-bottom: 0.6em; }
+  .archive > ul > li { margin-bottom: 0.7em; line-height: 1.6; }
+  .archive > ul > li > ul { margin-top: 0.25em; }
+  .archive > p > strong { display: inline-block; margin-top: 0.6em; }
+</style>
+
 Education
 ======
 * Ph.D. in Information Systems, Graduate School of Information, Yonsei University (in progress)
