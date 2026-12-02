@@ -55,6 +55,6 @@ Publications
 
 **International Conference Papers**
 
-* **Jaehui Kim**, Taijun Kang, and Hee-Woong Kim. "From Static to Dynamic: Theory-Driven Generative Personas for Strategic Simulation." *Workshop on Information Technologies and Systems (WITS)*, 2026.
+* **Jaehui Kim**, Taijun Kang, and Hee-Woong Kim. "From Static to Dynamic: Theory-Driven Generative Personas for Strategic Simulation." *Workshop on Information Technologies and Systems (WITS)*, Lisbon, Portugal, 2026.
 * Seongbeom Kim, **Jaehui Kim**, and Hee-Woong Kim. "[False Information Identification in the Gen AI Era: A Theory-Driven Artifact Typology Framework](/publication/2025-false-information-krais)." *Post-ICIS KrAIS Research Workshop*, Nashville, TN, USA, 2025.
 * Seongbeom Kim, **Jaehui Kim**, and Hee-Woong Kim. "[Enhancing Retail Demand Forecasting: A Decoupled Framework for Multiview Learning](/publication/2024-retail-demand-wits)." *Workshop on Information Technologies and Systems (WITS)*, Bangkok, Thailand, 2024.
