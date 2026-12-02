@@ -7,8 +7,30 @@ author_profile: true
 
 {% include base_path %}
 
+<style>
+  .project-row { display: flex; gap: 1.5em; align-items: center; padding: 1.4em 0; border-bottom: 1px solid var(--global-border-color, #e5e5e5); }
+  .project-row:first-of-type { border-top: 1px solid var(--global-border-color, #e5e5e5); }
+  .project-row__text { flex: 1; min-width: 0; }
+  .project-row__text .archive__item-title { margin-top: 0; }
+  .project-row__text p { margin: 0.4em 0 0; }
+  .project-row__text .page__date { font-size: 0.8em; }
+  .project-row__thumb { flex: 0 0 240px; }
+  .project-row__thumb img { display: block; width: 100%; border: 1px solid var(--global-border-color, #e5e5e5); border-radius: 6px; }
+  @media (max-width: 600px) {
+    .project-row { flex-direction: column-reverse; align-items: stretch; }
+    .project-row__thumb { flex-basis: auto; }
+  }
+</style>
 
 {% for post in site.portfolio %}
-  {% include archive-single.html %}
+  <article class="project-row" itemscope itemtype="http://schema.org/CreativeWork">
+    <div class="project-row__text">
+      <h2 class="archive__item-title" itemprop="headline"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a></h2>
+      <p class="page__date"><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time></p>
+      {% if post.excerpt %}<p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}</p>{% endif %}
+    </div>
+    {% if post.header.teaser %}
+    <a class="project-row__thumb" href="{{ base_path }}{{ post.url }}"><img src="{{ base_path }}{{ post.header.teaser }}" alt="{{ post.title }}" loading="lazy"></a>
+    {% endif %}
+  </article>
 {% endfor %}
-

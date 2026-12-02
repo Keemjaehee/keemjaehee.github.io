@@ -1,14 +1,20 @@
 ---
 title: "Development and Commercialization of an Intelligent Commercial-District Service Using a Captive Portal"
-excerpt: "Research Internship Project, POSTECH Institute of Artificial Intelligence (PIAI)<br/><img src='/images/portfolio-piai.png'>"
+excerpt: "Research Internship Project, POSTECH Institute of Artificial Intelligence (PIAI)"
 collection: portfolio
-date: 2022-07-01
+date: 2022-11-01
 header:
   teaser: /images/portfolio-piai.png
 ---
-Developed and commercialized an intelligent commercial-district (상권) service leveraging a captive portal, conducted as a research internship project.
+Designed an intelligent commercial-district (상권) service built on a captive portal, conducted as a research internship project. The service was designed to include:
 
-**Affiliation:** POSTECH Institute of Artificial Intelligence (PIAI) Research Internship, July 2022.
+* Smart-order service
+* User authentication
+* Store management features for small business owners (소상공인)
+* Customer management features
 
-<!-- 이미지 업로드 후 아래 경로에 파일명을 맞추세요 -->
-![Project image](/images/portfolio-piai.png)
+As part of the project, developed models forecasting future foot traffic and changes in visitor counts for the commercial district.
+
+**Affiliation:** POSTECH Institute of Artificial Intelligence (PIAI) Research Internship, Nov – Dec 2022.
+
+![Project image](/images/portfolio-piai.png){: style="width:75%"}
