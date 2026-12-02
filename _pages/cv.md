@@ -11,54 +11,50 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D. in Information Systems, Graduate School of Information, Yonsei University (in progress)
+* M.S. in Information Systems, Graduate School of Information, Yonsei University, 2025
+* B.A. in Communication, Myongji University, 2021
 
-Work experience
+Research Interests
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Applied Artificial Intelligence
+* Business Intelligence
+* Social Science
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+Work Experience
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Nov 2022 – Dec 2022: Research Intern
+  * POSTECH Institute of Artificial Intelligence (PIAI)
+
+* Dec 2018 – Jul 2019: Intern Producer (PD)
+  * Channel A, Seoul, Korea
+
+* Jul 2018 – Aug 2018: Intern
+  * Korean Education Centre, Sydney, Australia (under the Consulate General of the Republic of Korea in Sydney)
+
+* Feb 2018: Intern
+  * Olympic Broadcasting Services (OBS), PyeongChang 2018 Winter Olympics
+
+Skills and Techniques
+======
+* LLM Tools: Claude Code, Codex
+* Programming Languages: Python, R
+* Development Tools: Jupyter Notebook, SPSS, SmartPLS
+* Machine Learning Frameworks: Scikit-learn, Keras, TensorFlow
+
+Teaching
+======
+* Guest Lecturer, Data Science for Business (GSI7606.01-00), Graduate School of Information, Yonsei University, May 2024
+* Guest Lecturer, Data Science & Python Programming, Korean Society of Management Information Systems (KMIS), Feb 2024
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+**Journal Articles**
+
+* **Jaehui Kim**, Hyunjung Choi, and Hee-Woong Kim. "[Bridging the AI Gap between Information Systems Research and Industry Practice](/publication/2026-bridging-ai-gap)." *Asia Pacific Journal of Information Systems (APJIS)*, Vol. 36, No. 2, pp. 210–237, 2026.
+
+**International Conference Papers**
+
+* **Jaehui Kim**, Taijun Kang, and Hee-Woong Kim. "From Static to Dynamic: Theory-Driven Generative Personas for Strategic Simulation." *Workshop on Information Technologies and Systems (WITS)*, 2026.
+* Seongbeom Kim, **Jaehui Kim**, and Hee-Woong Kim. "[False Information Identification in the Gen AI Era: A Theory-Driven Artifact Typology Framework](/publication/2025-false-information-krais)." *Post-ICIS KrAIS Research Workshop*, Nashville, TN, USA, 2025.
+* Seongbeom Kim, **Jaehui Kim**, and Hee-Woong Kim. "[Enhancing Retail Demand Forecasting: A Decoupled Framework for Multiview Learning](/publication/2024-retail-demand-wits)." *Workshop on Information Technologies and Systems (WITS)*, Bangkok, Thailand, 2024.
