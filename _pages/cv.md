@@ -28,6 +28,30 @@ Research Interests
 * Business Intelligence
 * Social Science
 
+Publications
+======
+**Journal Articles**
+
+* **Jaehui Kim**, Hyunjung Choi, and Hee-Woong Kim. "[Bridging the AI Gap between Information Systems Research and Industry Practice](/publication/2026-bridging-ai-gap)." *Asia Pacific Journal of Information Systems (APJIS)*, Vol. 36, No. 2, pp. 210–237, 2026.
+
+**International Conference Papers**
+
+* **Jaehui Kim**, Taijun Kang, and Hee-Woong Kim. "From Static to Dynamic: Theory-Driven Generative Personas for Strategic Simulation." *Workshop on Information Technologies and Systems (WITS)*, Lisbon, Portugal, 2026.
+* Seongbeom Kim, **Jaehui Kim**, and Hee-Woong Kim. "[False Information Identification in the Gen AI Era: A Theory-Driven Artifact Typology Framework](/publication/2025-false-information-krais)." *Post-ICIS KrAIS Research Workshop*, Nashville, TN, USA, 2025.
+* Seongbeom Kim, **Jaehui Kim**, and Hee-Woong Kim. "[Enhancing Retail Demand Forecasting: A Decoupled Framework for Multiview Learning](/publication/2024-retail-demand-wits)." *Workshop on Information Technologies and Systems (WITS)*, Bangkok, Thailand, 2024.
+
+Teaching
+======
+* Guest Lecturer, Data Science for Business (GSI7606.01-00), Graduate School of Information, Yonsei University, May 2024
+* Guest Lecturer, Data Science & Python Programming, Korean Society of Management Information Systems (KMIS), Feb 2024
+
+Skills and Techniques
+======
+* LLM Tools: Claude Code, Codex
+* Programming Languages: Python, R
+* Development Tools: Jupyter Notebook, SPSS, SmartPLS
+* Machine Learning Frameworks: Scikit-learn, Keras, TensorFlow
+
 Work Experience
 ======
 * Nov 2022 – Dec 2022: Research Intern
@@ -41,27 +65,3 @@ Work Experience
 
 * Feb 2018: Intern
   * Olympic Broadcasting Services (OBS), PyeongChang 2018 Winter Olympics
-
-Skills and Techniques
-======
-* LLM Tools: Claude Code, Codex
-* Programming Languages: Python, R
-* Development Tools: Jupyter Notebook, SPSS, SmartPLS
-* Machine Learning Frameworks: Scikit-learn, Keras, TensorFlow
-
-Teaching
-======
-* Guest Lecturer, Data Science for Business (GSI7606.01-00), Graduate School of Information, Yonsei University, May 2024
-* Guest Lecturer, Data Science & Python Programming, Korean Society of Management Information Systems (KMIS), Feb 2024
-
-Publications
-======
-**Journal Articles**
-
-* **Jaehui Kim**, Hyunjung Choi, and Hee-Woong Kim. "[Bridging the AI Gap between Information Systems Research and Industry Practice](/publication/2026-bridging-ai-gap)." *Asia Pacific Journal of Information Systems (APJIS)*, Vol. 36, No. 2, pp. 210–237, 2026.
-
-**International Conference Papers**
-
-* **Jaehui Kim**, Taijun Kang, and Hee-Woong Kim. "From Static to Dynamic: Theory-Driven Generative Personas for Strategic Simulation." *Workshop on Information Technologies and Systems (WITS)*, Lisbon, Portugal, 2026.
-* Seongbeom Kim, **Jaehui Kim**, and Hee-Woong Kim. "[False Information Identification in the Gen AI Era: A Theory-Driven Artifact Typology Framework](/publication/2025-false-information-krais)." *Post-ICIS KrAIS Research Workshop*, Nashville, TN, USA, 2025.
-* Seongbeom Kim, **Jaehui Kim**, and Hee-Woong Kim. "[Enhancing Retail Demand Forecasting: A Decoupled Framework for Multiview Learning](/publication/2024-retail-demand-wits)." *Workshop on Information Technologies and Systems (WITS)*, Bangkok, Thailand, 2024.
